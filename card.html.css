@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-box{
+    height: 100vh;
+    border: 1px solid blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card1{
+    width: 294px;
+    height: 420px;
+    border: 2px solid;
+    padding: 40px 15px;
+    position: relative;
+    border-radius: 8px;
+    margin: 0 25px;
+    
+}
+
+.card-icon{
+    width: 70px;
+    height: 70px;
+    display: block;
+    margin: auto;
+}
+
+.card-title{
+    margin: 25px 0;
+    text-align: center;
+}
+.card-content{
+    font-size: 18px;
+    text-align: center;
+}
+.card-btn{
+    position: absolute;
+    bottom: 8%;
+    width: 90%;
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    background-color: black;
+}
+
+.card-btn a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+} 
